@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.example.signswap.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["AbstractSignEditScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

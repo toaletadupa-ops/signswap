@@ -1,0 +1,11 @@
+{
+  "key.signswap.menu": "Otwórz menu Sign Swap",
+  "category.signswap": "Sign Swap",
+  "signswap.title": "Sign Swap",
+  "signswap.on": "Status: WŁĄCZONY",
+  "signswap.off": "Status: WYŁĄCZONY",
+  "signswap.enable": "Włącz",
+  "signswap.disable": "Wyłącz",
+  "signswap.key": "Klawisz zamiany: %s",
+  "signswap.press": "Naciśnij klawisz (Esc anuluje)"
+}

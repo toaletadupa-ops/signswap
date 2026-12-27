@@ -1,0 +1,11 @@
+{
+  "key.signswap.menu": "Open Sign Swap menu",
+  "category.signswap": "Sign Swap",
+  "signswap.title": "Sign Swap",
+  "signswap.on": "Status: ENABLED",
+  "signswap.off": "Status: DISABLED",
+  "signswap.enable": "Enable",
+  "signswap.disable": "Disable",
+  "signswap.key": "Swap key: %s",
+  "signswap.press": "Press a key (Esc cancels)"
+}
